@@ -21,5 +21,3 @@ whatever proves out can **make its way into Knots through human review**.
 
 - Source / release branch: [`BitcoinVibe/bitcoin`](https://github.com/BitcoinVibe/bitcoin) (`29.x-vibe`)
 - Intermediates: [`BitcoinVibe-devel/bitcoin`](https://github.com/BitcoinVibe-devel/bitcoin)
-- Bitcoin Vibe Node is **not affiliated with, endorsed by, or sponsored by** the Bitcoin
-  Core or Bitcoin Knots projects.
